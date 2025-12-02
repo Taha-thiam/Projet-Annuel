@@ -10,5 +10,30 @@ do
     Console.WriteLine("Choisissez l'opération à effectuer (+, -, *, /) : ");
     string operation = Console.ReadLine();
     double resultat = 0;
-
+switch (operation)
+    {
+        case "+":
+            resultat = num1 + num2;
+            break;
+        case "-":
+            resultat = num1 - num2;
+            break;
+        case "*":
+            resultat = num1 * num2;
+            break;
+        case "/":
+            if (num2 != 0)
+            {
+                resultat = num1 / num2;
+            }
+            else
+            {
+                Console.WriteLine("Erreur : Division par zéro.");
+                continue;
+            }
+            break;
+        default:
+            Console.WriteLine("Opération invalide.");
+            continue;
+    }
    
